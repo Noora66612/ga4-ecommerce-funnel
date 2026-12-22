@@ -1,3 +1,10 @@
+# TODO
+
+## Baseline numbers (2020-11-01 to 2021-01-31)
+- Events: 4,295,584
+- Users: 270,154
+- Days: 92
+
 ## Done
 - [x] M0: BigQuery setup
 - [x] M1: data quality checks and metric definitions (E0-E11)
